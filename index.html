@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Hosting</title>
+<style>
+:root{--bg:#07111f;--panel:#101f33;--panel2:#142944;--blue:#168cff;--cyan:#36c7ff;--txt:#edf6ff;--muted:#9bb0c8;--line:#24415f}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#06101d,#0b1d34 60%,#06101d);color:var(--txt);font:15px system-ui,Arial}
+header{padding:22px 16px;background:#081729;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:1050px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),#064a9c);display:grid;place-items:center;font-weight:900;box-shadow:0 8px 25px #087de455}.brand strong{font-size:20px;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:2px}
+nav{display:flex;gap:8px;overflow:auto;padding:12px 0 0}nav button,.btn{border:1px solid var(--line);background:#10243b;color:var(--txt);padding:10px 13px;border-radius:10px;font-weight:650;white-space:nowrap;cursor:pointer}nav button.active,.btn.primary{background:linear-gradient(100deg,#0875e5,#10a7e8);border-color:transparent}
+main{padding:22px 15px 55px}.hero{padding:25px;border:1px solid #1c4770;border-radius:20px;background:radial-gradient(circle at 85% 5%,#1269a955,transparent 35%),linear-gradient(135deg,#102c4c,#0c1c30);margin-bottom:18px}.eyebrow{color:#5dcaff;font-weight:800;font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.05;margin:10px 0}.hero p{color:#b6cce2;max-width:650px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}.card{background:linear-gradient(145deg,#11243a,#0d1b2c);border:1px solid var(--line);border-radius:16px;padding:17px}.card h3{margin:6px 0}.muted{color:var(--muted);line-height:1.5}.price{font-size:25px;font-weight:850;margin:13px 0}.tag{display:inline-block;border:1px solid #24547c;color:#8edcff;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800}.section{display:none}.section.active{display:block}.section h2{margin:5px 0 15px}.field{display:grid;gap:6px;margin:11px 0}.field label{color:#b9cce0;font-size:13px}.field input,.field select,.field textarea{width:100%;background:#071525;color:white;border:1px solid #29445f;border-radius:10px;padding:12px;font:inherit}.notice{border:1px solid #80662d;background:#352b13;color:#ffdf91;padding:13px;border-radius:12px;line-height:1.5;margin:14px 0}.success{border:1px solid #22694b;background:#102d25;color:#a8f0ce;padding:12px;border-radius:10px;margin-top:12px;display:none}.stat{font-size:27px;font-weight:850}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.list{padding-left:18px;color:#c2d5e8;line-height:1.8}footer{text-align:center;color:#7890aa;padding:22px;font-size:12px}
+</style></head>
+<body>
+<header><div class="wrap">
+ <div class="brand"><div class="logo">NH</div><div><strong>NEW HOSTING</strong><small>SUA ESTRUTURA. SUA CONEXÃO.</small></div></div>
+ <nav id="nav">
+  <button class="active" data-tab="loja">Loja</button><button data-tab="cliente">Área do cliente</button><button data-tab="revenda">Revendedores</button><button data-tab="admin">Administração</button>
+ </nav>
+</div></header>
+<main class="wrap">
+<section id="loja" class="section active">
+ <div class="hero"><div class="eyebrow">DESEMPENHO • SUPORTE • TECNOLOGIA</div><h1>Hospedagem para<br>seus projetos crescerem.</h1><p>NEW Hosting — uma plataforma planejada para SA-MP, MTA, VPS, hospedagem de sites e revenda.</p><span class="tag">PLATAFORMA EM DESENVOLVIMENTO</span></div>
+ <div class="row"><h2>Nossos serviços</h2><span class="muted">Catálogo demonstrativo</span></div>
+ <div class="grid">
+  <article class="card"><span class="tag">GAME HOSTING</span><h3>SA-MP</h3><p class="muted">Hospedagem para servidores multiplayer.</p><div class="price">Em breve</div><button class="btn primary" onclick="interest('SA-MP')">Tenho interesse</button></article>
+  <article class="card"><span class="tag">GAME HOSTING</span><h3>MTA</h3><p class="muted">Infraestrutura para projetos MTA.</p><div class="price">Em breve</div><button class="btn primary" onclick="interest('MTA')">Tenho interesse</button></article>
+  <article class="card"><span class="tag">CLOUD</span><h3>VPS</h3><p class="muted">Máquinas virtuais para aplicações.</p><div class="price">Em breve</div><button class="btn primary" onclick="interest('VPS')">Tenho interesse</button></article>
+  <article class="card"><span class="tag">WEB</span><h3>Sites</h3><p class="muted">Hospedagem para sites e projetos web.</p><div class="price">Em breve</div><button class="btn primary" onclick="interest('Hospedagem de sites')">Tenho interesse</button></article>
+  <article class="card"><span class="tag">BUSINESS</span><h3>Revenda</h3><p class="muted">Área para futuros parceiros e revendedores.</p><div class="price">Em breve</div><button class="btn primary" onclick="interest('Revenda')">Tenho interesse</button></article>
+ </div>
+ <div class="card" style="margin-top:15px"><h3>Receba novidades</h3><p class="muted">Deixe seu contato para demonstrar interesse. Este formulário não vende nem cobra por serviços.</p><div class="field"><label>Seu nome</label><input id="iname" placeholder="Nome"></div><div class="field"><label>Contato (Discord ou e-mail)</label><input id="icontact" placeholder="Seu contato"></div><div class="field"><label>Serviço de interesse</label><select id="iservice"><option>SA-MP</option><option>MTA</option><option>VPS</option><option>Hospedagem de sites</option><option>Revenda</option></select></div><button class="btn primary" onclick="saveInterest()">Enviar interesse</button><div class="success" id="interestMsg">Interesse salvo neste navegador.</div></div>
+</section>
+<section id="cliente" class="section">
+ <div class="hero"><div class="eyebrow">PORTAL DO CLIENTE</div><h1>Seus serviços em um só lugar.</h1><p>Esta é a prévia da futura área do cliente.</p></div>
+ <div class="notice">Demonstração: ainda não existe login seguro, serviço provisionado ou conexão com máquinas. Não coloque senhas reais aqui.</div>
+ <div class="grid"><div class="card"><h3>Meus servidores</h3><p class="muted">Nenhum servidor vinculado.</p><button class="btn" onclick="alert('O gerenciamento será ativado após conectar a infraestrutura.')">Ver gerenciamento</button></div><div class="card"><h3>Faturas</h3><p class="muted">Nenhuma fatura disponível.</p></div><div class="card"><h3>Suporte</h3><p class="muted">Central de atendimento em planejamento.</p></div></div>
+</section>
+<section id="revenda" class="section">
+ <div class="hero"><div class="eyebrow">PROGRAMA DE PARCEIROS</div><h1>Revenda NEW Hosting.</h1><p>Uma futura área para parceiros venderem serviços com seus próprios clientes e limites definidos.</p></div>
+ <div class="notice">O programa de revenda ainda não está ativo. Não anuncie cotas nem receba pagamentos até existirem infraestrutura, contrato e regras de suporte.</div>
+ <div class="card"><h3>Recursos planejados</h3><ul class="list"><li>Painel individual de revendedor</li><li>Cadastro e gestão de clientes</li><li>Planos e limites de recursos</li><li>Relatório de pedidos e comissões</li><li>Permissões separadas por conta</li></ul></div>
+</section>
+<section id="admin" class="section">
+ <div class="hero"><div class="eyebrow">CENTRAL ADMINISTRATIVA</div><h1>Visão geral da operação.</h1><p>Prévia visual do futuro painel interno.</p></div>
+ <div class="notice">Atenção: esta tela não possui autenticação nem backend. Os dados são locais e não devem ser usados para operar uma empresa ou guardar dados de clientes.</div>
+ <div class="grid"><div class="card"><div class="muted">Pedidos de interesse neste aparelho</div><div class="stat" id="count">0</div></div><div class="card"><div class="muted">Servidores ativos</div><div class="stat">0</div></div><div class="card"><div class="muted">Revendedores</div><div class="stat">0</div></div><div class="card"><div class="muted">Pagamentos Pix</div><div class="stat">Desativado</div></div></div>
+ <div class="card" style="margin-top:14px"><div class="row"><h3>Interesses recebidos</h3><button class="btn" onclick="exportCSV()">Exportar CSV</button></div><div id="orders" class="muted">Nenhum interesse registrado neste aparelho.</div></div>
+</section>
+</main><footer>NEW Hosting © 2026 • Protótipo demonstrativo</footer>
+<script>
+const KEY='newhosting_interests_v1';
+function get(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function render(){let a=get();document.getElementById('count').textContent=a.length;let el=document.getElementById('orders');el.innerHTML=a.length?a.map(x=>`<div style="padding:10px 0;border-bottom:1px solid #24415f"><b>${esc(x.name)}</b> — ${esc(x.service)}<br><span class="muted">${esc(x.contact)} • ${esc(x.date)}</span></div>`).join(''):'Nenhum interesse registrado neste aparelho.'}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function saveInterest(){let name=document.getElementById('iname').value.trim(),contact=document.getElementById('icontact').value.trim(),service=document.getElementById('iservice').value;if(!name||!contact){alert('Preencha nome e contato.');return}let a=get();a.push({name,contact,service,date:new Date().toLocaleString('pt-BR')});localStorage.setItem(KEY,JSON.stringify(a));document.getElementById('interestMsg').style.display='block';document.getElementById('iname').value='';document.getElementById('icontact').value='';render()}
+function interest(s){document.getElementById('iservice').value=s;document.querySelector('#loja .card:last-child').scrollIntoView({behavior:'smooth'})}
+function exportCSV(){let a=get();if(!a.length){alert('Ainda não há registros.');return}let rows=[['Nome','Contato','Serviço','Data'],...a.map(x=>[x.name,x.contact,x.service,x.date])];let csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\n');let blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}),u=URL.createObjectURL(blob),link=document.createElement('a');link.href=u;link.download='new-hosting-interesses.csv';link.click();URL.revokeObjectURL(u)}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active');render()}));render();
+</script></body></html>
