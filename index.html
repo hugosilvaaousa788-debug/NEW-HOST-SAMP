@@ -1,287 +1,162 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07111f">
-  <title>NEW Hosting</title>
-  <style>
-    :root {
-      --bg:#07111f; --panel:#101f33; --panel2:#142944;
-      --blue:#168cff; --cyan:#36c7ff; --txt:#edf6ff;
-      --muted:#9bb0c8; --line:#24415f; --green:#35c98a;
-    }
-    * { box-sizing:border-box; }
-    body {
-      margin:0; min-height:100vh;
-      background:linear-gradient(145deg,#06101d,#0b1d34 60%,#06101d);
-      color:var(--txt); font:15px system-ui,Arial,sans-serif;
-    }
-    button,input,select { font:inherit; }
-    header {
-      padding:18px 15px 10px; background:#081729;
-      border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5;
-    }
-    .wrap { max-width:1050px; margin:0 auto; }
-    .brand { display:flex; align-items:center; gap:12px; }
-    .logo {
-      width:43px;height:43px;border-radius:13px;
-      background:linear-gradient(135deg,var(--blue),#064a9c);
-      display:grid;place-items:center;font-weight:900;
-    }
-    .brand strong { font-size:20px;letter-spacing:1px; }
-    .brand small { display:block;color:var(--muted);font-size:11px;letter-spacing:2px; }
-    nav { display:flex;gap:8px;overflow-x:auto;padding:13px 0 2px; }
-    nav button,.btn {
-      border:1px solid var(--line);background:#10243b;color:var(--txt);
-      padding:10px 13px;border-radius:10px;font-weight:650;
-      white-space:nowrap;cursor:pointer;
-    }
-    nav button.active,.btn.primary {
-      background:linear-gradient(100deg,#0875e5,#10a7e8);border-color:transparent;
-    }
-    button:focus-visible,input:focus-visible,select:focus-visible {
-      outline:2px solid var(--cyan);outline-offset:2px;
-    }
-    main { padding:22px 15px 55px; }
-    .section { display:none; }
-    .section.active { display:block; }
-    .hero {
-      padding:25px;border:1px solid #1c4770;border-radius:20px;
-      background:radial-gradient(circle at 85% 5%,#1269a955,transparent 35%),linear-gradient(135deg,#102c4c,#0c1c30);
-      margin-bottom:18px;
-    }
-    .eyebrow { color:#5dcaff;font-weight:800;font-size:12px;letter-spacing:2px; }
-    .hero h1 { font-size:clamp(28px,6vw,46px);line-height:1.05;margin:10px 0; }
-    .hero p { color:#b6cce2;max-width:650px;line-height:1.6; }
-    .grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px; }
-    .card {
-      background:linear-gradient(145deg,#11243a,#0d1b2c);
-      border:1px solid var(--line);border-radius:16px;padding:17px;
-    }
-    .card h3 { margin:6px 0; }
-    .muted { color:var(--muted);line-height:1.5; }
-    .price { font-size:25px;font-weight:850;margin:13px 0; }
-    .tag {
-      display:inline-block;border:1px solid #24547c;color:#8edcff;
-      border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800;
-    }
-    .field { display:grid;gap:6px;margin:11px 0; }
-    .field label { color:#b9cce0;font-size:13px; }
-    .field input,.field select {
-      width:100%;background:#071525;color:white;border:1px solid #29445f;
-      border-radius:10px;padding:12px;
-    }
-    .notice {
-      border:1px solid #80662d;background:#352b13;color:#ffdf91;
-      padding:13px;border-radius:12px;line-height:1.5;margin:14px 0;
-    }
-    .success {
-      border:1px solid #22694b;background:#102d25;color:#a8f0ce;
-      padding:12px;border-radius:10px;margin-top:12px;display:none;
-    }
-    .stat { font-size:27px;font-weight:850; }
-    .row { display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap; }
-    .list { padding-left:18px;color:#c2d5e8;line-height:1.8; }
-    footer { text-align:center;color:#7890aa;padding:22px;font-size:12px; }
-    .empty { padding:12px 0;color:var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>NEW Hosting | Painel</title>
+<style>
+:root{--bg:#071426;--panel:#0d2038;--panel2:#122b49;--line:#214363;--blue:#168cff;--cyan:#42d4ff;--txt:#edf6ff;--muted:#9db3ca;--green:#28c78a;--yellow:#f3bd4f;--red:#ff6577}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#12365b 0,#071426 38%,#050d19 100%);color:var(--txt);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px 0 20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:.4px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#041326;font-weight:1000;box-shadow:0 8px 30px #168cff55}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:2px}.topright{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:12px}.hero{padding:32px;border:1px solid #2a5c83;border-radius:22px;background:linear-gradient(120deg,#10375cdd,#0b1d34ee);box-shadow:0 18px 50px #0005}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.05;margin:10px 0}.hero p{color:#bdd0e3;max-width:650px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:1px solid var(--line);background:#142d49;color:var(--txt);padding:10px 15px;border-radius:11px;font-weight:750}.btn.primary{background:linear-gradient(135deg,var(--blue),#0870d2);border-color:#4cb4ff;color:white}.btn.good{background:#123c35;border-color:#237d69}.btn.danger{background:#421f2b;border-color:#884052}.btn:disabled{opacity:.5;cursor:not-allowed}.tabs{display:flex;gap:8px;overflow:auto;padding:18px 0}.tab{white-space:nowrap;border:1px solid var(--line);background:#0c1d31;color:var(--muted);padding:10px 14px;border-radius:10px}.tab.active{background:#123b62;border-color:var(--blue);color:white}.section{display:none}.section.active{display:block}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:10px 0 16px}.sectionhead h2{margin:0;font-size:24px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(160deg,#102640,#0b1b30);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.card h3{margin:0 0 7px}.price{font-size:26px;font-weight:900;margin:14px 0}.price small{font-size:12px;color:var(--muted);font-weight:600}.tag{display:inline-block;border:1px solid #27547a;color:#91d9ff;border-radius:999px;padding:3px 9px;font-size:11px}.features{padding-left:18px;color:#bfd0e1;min-height:78px}.features li{margin:5px 0}.notice{padding:13px 15px;border:1px solid #6d5728;background:#302817;color:#f8d98b;border-radius:12px;margin:15px 0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}.stat{background:#0c2037;border:1px solid var(--line);border-radius:14px;padding:15px}.stat strong{display:block;font-size:26px}.stat span{color:var(--muted);font-size:12px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;min-width:620px;background:#0b1b30}th,td{text-align:left;padding:12px;border-bottom:1px solid #1b3855}th{color:#9fc4e5;font-size:12px;text-transform:uppercase;letter-spacing:.6px}td{color:#e1edf8}.status{font-size:11px;border-radius:999px;padding:4px 8px;background:#27354a;color:#c8d7e7}.status.pending{background:#45371d;color:#f8d98b}.status.active{background:#123d32;color:#8ff0c7}.status.paused{background:#45232b;color:#ffb4bf}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;color:#b7cce0;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#07182b;color:white;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan)}.formrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.empty{text-align:center;color:var(--muted);padding:24px}.small{font-size:12px}.footer{padding:28px 0 12px;color:#7891aa;text-align:center;font-size:12px}.hidden{display:none!important}.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.search{max-width:280px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#eaf6ff;color:#06182b;padding:11px 16px;border-radius:10px;box-shadow:0 10px 35px #0008;z-index:20;font-weight:700;display:none;max-width:90vw}.modalback{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal{width:min(480px,100%);background:#0d2038;border:1px solid var(--line);border-radius:17px;padding:20px;max-height:90vh;overflow:auto}.modalback.show{display:flex}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}
+@media(max-width:600px){.wrap{padding:12px}.hero{padding:22px}.formrow{grid-template-columns:1fr}.top{align-items:flex-start}.brand{font-size:19px}}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="brand">
-      <div class="logo">NH</div>
-      <div><strong>NEW HOSTING</strong><small>SUA ESTRUTURA. SUA CONEXÃO.</small></div>
-    </div>
-    <nav id="nav" aria-label="Navegação principal">
-      <button type="button" class="active" data-tab="loja">Loja</button>
-      <button type="button" data-tab="cliente">Área do cliente</button>
-      <button type="button" data-tab="revenda">Revendedores</button>
-      <button type="button" data-tab="admin">Administração</button>
-    </nav>
-  </div>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">NH</div><div>NEW HOSTING<small>HOSPEDAGEM • TECNOLOGIA • SUPORTE</small></div></div>
+ <div class="topright"><span class="pill">Demonstração</span><button class="btn" id="adminShortcut">Painel administrativo</button></div>
 </header>
 
-<main class="wrap">
-  <section id="loja" class="section active">
-    <div class="hero">
-      <div class="eyebrow">DESEMPENHO • SUPORTE • TECNOLOGIA</div>
-      <h1>Hospedagem para<br>seus projetos crescerem.</h1>
-      <p>NEW Hosting — uma plataforma planejada para SA-MP, MTA, VPS, hospedagem de sites e revenda.</p>
-      <span class="tag">PLATAFORMA EM DESENVOLVIMENTO</span>
-    </div>
+<section class="hero">
+ <div class="eyebrow">SUA ESTRUTURA COMEÇA AQUI</div>
+ <h1>Hospedagem com<br><span style="color:var(--cyan)">a sua identidade.</span></h1>
+ <p>Conheça os planos demonstrativos da NEW Hosting para SA-MP, MTA, VPS e sites. Consulte os planos e envie uma solicitação de interesse.</p>
+ <div class="actions"><button class="btn primary" data-go="loja">Ver planos</button><button class="btn" data-go="cliente">Área do cliente</button></div>
+</section>
 
-    <div class="row"><h2>Nossos serviços</h2><span class="muted">Catálogo demonstrativo</span></div>
-    <div class="grid">
-      <article class="card"><span class="tag">GAME HOSTING</span><h3>SA-MP</h3><p class="muted">Hospedagem para servidores multiplayer.</p><div class="price">Em breve</div><button type="button" class="btn primary interest-btn" data-service="SA-MP">Tenho interesse</button></article>
-      <article class="card"><span class="tag">GAME HOSTING</span><h3>MTA</h3><p class="muted">Infraestrutura para projetos MTA.</p><div class="price">Em breve</div><button type="button" class="btn primary interest-btn" data-service="MTA">Tenho interesse</button></article>
-      <article class="card"><span class="tag">CLOUD</span><h3>VPS</h3><p class="muted">Máquinas virtuais para aplicações.</p><div class="price">Em breve</div><button type="button" class="btn primary interest-btn" data-service="VPS">Tenho interesse</button></article>
-      <article class="card"><span class="tag">WEB</span><h3>Sites</h3><p class="muted">Hospedagem para sites e projetos web.</p><div class="price">Em breve</div><button type="button" class="btn primary interest-btn" data-service="Hospedagem de sites">Tenho interesse</button></article>
-      <article class="card"><span class="tag">BUSINESS</span><h3>Revenda</h3><p class="muted">Área para futuros parceiros e revendedores.</p><div class="price">Em breve</div><button type="button" class="btn primary interest-btn" data-service="Revenda">Tenho interesse</button></article>
-    </div>
+<nav class="tabs" aria-label="Navegação principal">
+ <button class="tab active" data-tab="loja">Loja</button>
+ <button class="tab" data-tab="cliente">Área do cliente</button>
+ <button class="tab" data-tab="revendedores">Revendedores</button>
+ <button class="tab" data-tab="admin">Administração</button>
+</nav>
 
-    <div class="card" style="margin-top:15px">
-      <h3>Receba novidades</h3>
-      <p class="muted">Deixe seu contato para demonstrar interesse. Este formulário não vende nem cobra por serviços.</p>
-      <form id="interestForm">
-        <div class="field"><label for="iname">Seu nome</label><input id="iname" name="name" placeholder="Nome" required maxlength="80"></div>
-        <div class="field"><label for="icontact">Contato (Discord ou e-mail)</label><input id="icontact" name="contact" placeholder="Seu contato" required maxlength="120"></div>
-        <div class="field"><label for="iservice">Serviço de interesse</label>
-          <select id="iservice" name="service">
-            <option>SA-MP</option><option>MTA</option><option>VPS</option><option>Hospedagem de sites</option><option>Revenda</option>
-          </select>
-        </div>
-        <button class="btn primary" type="submit">Enviar interesse</button>
-      </form>
-      <div class="success" id="interestMsg" role="status">Interesse salvo neste navegador.</div>
-    </div>
-  </section>
+<main>
+<section class="section active" id="loja">
+ <div class="sectionhead"><div><h2>Nossos planos</h2><div class="muted">Catálogo demonstrativo — disponibilidade sob consulta.</div></div></div>
+ <div class="notice">Aviso: os planos abaixo são apenas exemplos. Nenhum servidor é criado e nenhum pagamento é processado por este site.</div>
+ <div class="grid" id="plans"></div>
+</section>
 
-  <section id="cliente" class="section">
-    <div class="hero"><div class="eyebrow">PORTAL DO CLIENTE</div><h1>Seus serviços em um só lugar.</h1><p>Esta é a prévia da futura área do cliente.</p></div>
-    <div class="notice">Demonstração: ainda não existe login seguro, serviço provisionado ou conexão com máquinas. Não coloque senhas reais aqui.</div>
-    <div class="grid">
-      <div class="card"><h3>Meus servidores</h3><p class="muted">Nenhum servidor vinculado.</p><button type="button" class="btn" id="manageBtn">Ver gerenciamento</button></div>
-      <div class="card"><h3>Faturas</h3><p class="muted">Nenhuma fatura disponível.</p></div>
-      <div class="card"><h3>Suporte</h3><p class="muted">Central de atendimento em planejamento.</p></div>
-    </div>
-  </section>
+<section class="section" id="cliente">
+ <div class="sectionhead"><div><h2>Área do cliente</h2><div class="muted">Consulte as solicitações registradas neste navegador.</div></div></div>
+ <div class="card">
+  <h3>Consultar solicitações</h3>
+  <div class="formrow">
+   <div class="field"><label for="clientEmail">Seu e-mail</label><input id="clientEmail" type="email" placeholder="voce@email.com"></div>
+   <div class="field" style="align-self:end"><button class="btn primary" id="findOrders">Consultar</button></div>
+  </div>
+  <div id="clientResults" class="muted small">Digite o e-mail usado na solicitação.</div>
+ </div>
+</section>
 
-  <section id="revenda" class="section">
-    <div class="hero"><div class="eyebrow">PROGRAMA DE PARCEIROS</div><h1>Revenda NEW Hosting.</h1><p>Uma futura área para parceiros venderem serviços com seus próprios clientes e limites definidos.</p></div>
-    <div class="notice">O programa de revenda ainda não está ativo. Não anuncie cotas nem receba pagamentos até existirem infraestrutura, contrato e regras de suporte.</div>
-    <div class="card"><h3>Recursos planejados</h3><ul class="list"><li>Painel individual de revendedor</li><li>Cadastro e gestão de clientes</li><li>Planos e limites de recursos</li><li>Relatório de pedidos e comissões</li><li>Permissões separadas por conta</li></ul></div>
-  </section>
+<section class="section" id="revendedores">
+ <div class="sectionhead"><div><h2>Área de revendedores</h2><div class="muted">Cadastro de interesse para futuras parcerias.</div></div></div>
+ <div class="grid">
+  <div class="card"><span class="tag">PARCERIAS</span><h3>Seja revendedor</h3><p class="muted">Registre seu interesse. A equipe poderá avaliar uma parceria quando a operação estiver disponível.</p>
+   <div class="field"><label for="resellerName">Nome</label><input id="resellerName" placeholder="Seu nome"></div>
+   <div class="field"><label for="resellerContact">Discord ou e-mail</label><input id="resellerContact" placeholder="Seu contato"></div>
+   <button class="btn primary" id="resellerSend">Enviar interesse</button>
+  </div>
+  <div class="card"><h3>Como funciona?</h3><ul class="features"><li>Cadastro de interesse</li><li>Avaliação da parceria</li><li>Condições comerciais a definir</li></ul><p class="small muted">Não há comissão, revenda ou crédito habilitado nesta demonstração.</p></div>
+ </div>
+</section>
 
-  <section id="admin" class="section">
-    <div class="hero"><div class="eyebrow">CENTRAL ADMINISTRATIVA</div><h1>Painel administrativo</h1><p>Prévia local para acompanhar os pedidos de interesse recebidos neste navegador.</p></div>
-    <div class="notice">Este painel ainda não tem login seguro nem servidor conectado. Os registros ficam somente neste navegador e não são compartilhados com outros aparelhos. Não use para guardar dados sensíveis ou administrar vendas reais.</div>
-    <div class="grid">
-      <div class="card"><div class="muted">Interesses neste aparelho</div><div class="stat" id="count">0</div></div>
-      <div class="card"><div class="muted">Servidores ativos</div><div class="stat">0</div></div>
-      <div class="card"><div class="muted">Revendedores</div><div class="stat">0</div></div>
-      <div class="card"><div class="muted">Pagamentos Pix</div><div class="stat">Desativado</div></div>
-    </div>
-    <div class="card" style="margin-top:14px">
-      <div class="row"><h3>Interesses recebidos</h3><button type="button" class="btn" id="exportBtn">Exportar CSV</button></div>
-      <div id="orders" class="empty">Nenhum interesse registrado neste aparelho.</div>
-    </div>
-  </section>
+<section class="section" id="admin">
+ <div class="sectionhead"><div><h2>Painel administrativo</h2><div class="muted">Visão local de demonstração.</div></div><button class="btn" id="exportCsv">Exportar solicitações CSV</button></div>
+ <div class="notice">Este painel não possui login seguro nem servidor central. Os dados ficam somente no armazenamento deste navegador e não são compartilhados entre aparelhos.</div>
+ <div class="stats">
+  <div class="stat"><strong id="statOrders">0</strong><span>Solicitações</span></div>
+  <div class="stat"><strong id="statPending">0</strong><span>Pendentes</span></div>
+  <div class="stat"><strong id="statResellers">0</strong><span>Interesses de revenda</span></div>
+  <div class="stat"><strong id="statPlans">4</strong><span>Planos no catálogo</span></div>
+ </div>
+ <div class="card" style="margin-bottom:14px"><div class="sectionhead"><div><h3>Solicitações de clientes</h3><span class="muted small">Atualize o status para organizar os contatos.</span></div><input class="field search" id="orderSearch" placeholder="Buscar nome ou e-mail" style="margin:0"></div>
+  <div class="tablewrap"><table><thead><tr><th>Cliente</th><th>Plano</th><th>Contato</th><th>Status</th><th>Ação</th></tr></thead><tbody id="ordersBody"></tbody></table></div>
+  <div id="ordersEmpty" class="empty">Nenhuma solicitação registrada.</div>
+ </div>
+ <div class="card"><h3>Interesses de revendedores</h3><div class="tablewrap"><table><thead><tr><th>Nome</th><th>Contato</th><th>Data</th></tr></thead><tbody id="resellersBody"></tbody></table></div><div id="resellersEmpty" class="empty">Nenhum cadastro de interesse.</div></div>
+</section>
 </main>
-<footer>NEW Hosting © 2026 • Protótipo demonstrativo</footer>
+<footer class="footer">© <span id="year"></span> NEW Hosting • Demonstração independente, sem serviços ativos.</footer>
+</div>
+
+<div class="modalback" id="requestModal">
+ <div class="modal">
+  <div class="modalhead"><h3>Solicitar informações</h3><button class="btn" id="closeModal" aria-label="Fechar">✕</button></div>
+  <p class="muted small" id="selectedPlan"></p>
+  <div class="field"><label for="reqName">Nome</label><input id="reqName" maxlength="80" placeholder="Seu nome"></div>
+  <div class="field"><label for="reqEmail">E-mail</label><input id="reqEmail" type="email" maxlength="120" placeholder="voce@email.com"></div>
+  <div class="field"><label for="reqContact">Discord ou WhatsApp</label><input id="reqContact" maxlength="100" placeholder="Seu contato"></div>
+  <div class="field"><label for="reqNotes">Observação (opcional)</label><textarea id="reqNotes" rows="3" maxlength="500" placeholder="Conte o que você precisa"></textarea></div>
+  <div class="notice small">Esta ação apenas registra um pedido de contato neste aparelho. Não é compra, reserva de servidor nem pagamento.</div>
+  <button class="btn primary" id="submitRequest">Enviar solicitação</button>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
-(() => {
-  'use strict';
-  const KEY = 'newhosting_interests_v1';
-  const navButtons = Array.from(document.querySelectorAll('#nav button'));
-  const sections = Array.from(document.querySelectorAll('main .section'));
-
-  function getInterests() {
-    try {
-      const data = JSON.parse(localStorage.getItem(KEY) || '[]');
-      return Array.isArray(data) ? data : [];
-    } catch (_) {
-      return [];
-    }
-  }
-
-  function escapeHTML(value) {
-    return String(value ?? '').replace(/[&<>"']/g, char => ({
-      '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
-    })[char]);
-  }
-
-  function renderAdmin() {
-    const items = getInterests();
-    document.getElementById('count').textContent = String(items.length);
-    const orders = document.getElementById('orders');
-    if (!items.length) {
-      orders.textContent = 'Nenhum interesse registrado neste aparelho.';
-      return;
-    }
-    orders.innerHTML = items.map(item =>
-      `<div style="padding:10px 0;border-bottom:1px solid #24415f">
-        <b>${escapeHTML(item.name)}</b> — ${escapeHTML(item.service)}<br>
-        <span class="muted">${escapeHTML(item.contact)} • ${escapeHTML(item.date)}</span>
-      </div>`
-    ).join('');
-  }
-
-  function showTab(tabId) {
-    const target = document.getElementById(tabId);
-    if (!target || !target.classList.contains('section')) return;
-    navButtons.forEach(button => {
-      const selected = button.dataset.tab === tabId;
-      button.classList.toggle('active', selected);
-      button.setAttribute('aria-current', selected ? 'page' : 'false');
-    });
-    sections.forEach(section => section.classList.toggle('active', section.id === tabId));
-    renderAdmin();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  navButtons.forEach(button => {
-    button.addEventListener('click', () => showTab(button.dataset.tab));
-  });
-
-  document.querySelectorAll('.interest-btn').forEach(button => {
-    button.addEventListener('click', () => {
-      document.getElementById('iservice').value = button.dataset.service;
-      document.getElementById('interestForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      document.getElementById('iname').focus();
-    });
-  });
-
-  document.getElementById('interestForm').addEventListener('submit', event => {
-    event.preventDefault();
-    const name = document.getElementById('iname').value.trim();
-    const contact = document.getElementById('icontact').value.trim();
-    const service = document.getElementById('iservice').value;
-    if (!name || !contact) return;
-    const items = getInterests();
-    items.push({ name, contact, service, date: new Date().toLocaleString('pt-BR') });
-    try {
-      localStorage.setItem(KEY, JSON.stringify(items));
-      document.getElementById('interestMsg').style.display = 'block';
-      event.target.reset();
-      renderAdmin();
-    } catch (_) {
-      alert('Não foi possível salvar neste navegador. Verifique o espaço disponível.');
-    }
-  });
-
-  document.getElementById('manageBtn').addEventListener('click', () => {
-    alert('O gerenciamento será ativado quando a NEW Hosting tiver uma infraestrutura real conectada.');
-  });
-
-  document.getElementById('exportBtn').addEventListener('click', () => {
-    const items = getInterests();
-    if (!items.length) {
-      alert('Ainda não há registros para exportar.');
-      return;
-    }
-    const rows = [['Nome','Contato','Serviço','Data'], ...items.map(item =>
-      [item.name, item.contact, item.service, item.date]
-    )];
-    const csv = rows.map(row =>
-      row.map(value => '"' + String(value ?? '').replace(/"/g, '""') + '"').join(';')
-    ).join('\r\n');
-    const blob = new Blob(['\ufeff' + csv], { type:'text/csv;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'new-hosting-interesses.csv';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  });
-
-  renderAdmin();
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const KEY='newhosting_demo_v2';
+const plans=[
+ {id:'samp',name:'SA-MP',price:'R$ 3,90',desc:'Plano demonstrativo para comunidades SA-MP.',features:['Consulta de configuração','Suporte a combinar','Ativação não disponível']},
+ {id:'mta',name:'MTA',price:'R$ 9,90',desc:'Plano demonstrativo para projetos MTA.',features:['Consulta de recursos','Configuração a combinar','Ativação não disponível']},
+ {id:'vps',name:'VPS',price:'Sob consulta',desc:'Consulte futuramente opções de VPS.',features:['Recursos a definir','Localização a definir','Ativação não disponível']},
+ {id:'site',name:'Hospedagem de sites',price:'Sob consulta',desc:'Espaço demonstrativo para projetos web.',features:['Domínio a definir','Banco de dados a definir','Ativação não disponível']}
+];
+let selected=null;
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'{}');return{orders:Array.isArray(v.orders)?v.orders:[],resellers:Array.isArray(v.resellers)?v.resellers:[]}}catch(e){return{orders:[],resellers:[]}}}
+function save(data){localStorage.setItem(KEY,JSON.stringify(data))}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',2600)}
+function showTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='admin')renderAdmin()}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
+$('adminShortcut').addEventListener('click',()=>showTab('admin'));
+function renderPlans(){
+ $('plans').innerHTML=plans.map(p=>`<article class="card"><span class="tag">CONSULTA</span><h3>${esc(p.name)}</h3><p class="muted small">${esc(p.desc)}</p><div class="price">${esc(p.price)} <small>${p.price.startsWith('R$')?'/ mês*':''}</small></div><ul class="features">${p.features.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="btn primary" data-plan="${p.id}">Tenho interesse</button></article>`).join('');
+ document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>openRequest(b.dataset.plan)));
+}
+function openRequest(id){selected=plans.find(p=>p.id===id);if(!selected)return;$('selectedPlan').textContent='Plano selecionado: '+selected.name;$('requestModal').classList.add('show')}
+function closeRequest(){$('requestModal').classList.remove('show')}
+$('closeModal').addEventListener('click',closeRequest);
+$('requestModal').addEventListener('click',e=>{if(e.target===$('requestModal'))closeRequest()});
+$('submitRequest').addEventListener('click',()=>{
+ const name=$('reqName').value.trim(),email=$('reqEmail').value.trim(),contact=$('reqContact').value.trim();
+ if(!selected||!name||!email||!email.includes('@')||!contact){toast('Preencha nome, e-mail válido e contato.');return}
+ const data=load();data.orders.unshift({id:Date.now().toString(36),name,email,contact,notes:$('reqNotes').value.trim(),plan:selected.name,status:'Pendente',date:new Date().toLocaleString('pt-BR')});save(data);
+ ['reqName','reqEmail','reqContact','reqNotes'].forEach(id=>$(id).value='');closeRequest();toast('Solicitação registrada neste aparelho.');renderAdmin();
+});
+$('findOrders').addEventListener('click',()=>{
+ const email=$('clientEmail').value.trim().toLowerCase();if(!email){toast('Digite seu e-mail.');return}
+ const rows=load().orders.filter(o=>o.email.toLowerCase()===email);
+ $('clientResults').innerHTML=rows.length?`<div class="tablewrap"><table><thead><tr><th>Plano</th><th>Data</th><th>Status</th></tr></thead><tbody>${rows.map(o=>`<tr><td>${esc(o.plan)}</td><td>${esc(o.date)}</td><td>${esc(o.status)}</td></tr>`).join('')}</tbody></table></div>`:'Nenhuma solicitação encontrada neste navegador.';
+});
+$('resellerSend').addEventListener('click',()=>{
+ const name=$('resellerName').value.trim(),contact=$('resellerContact').value.trim();if(!name||!contact){toast('Preencha nome e contato.');return}
+ const d=load();d.resellers.unshift({name,contact,date:new Date().toLocaleString('pt-BR')});save(d);$('resellerName').value='';$('resellerContact').value='';toast('Interesse registrado neste aparelho.');renderAdmin();
+});
+function renderAdmin(){
+ const d=load();$('statOrders').textContent=d.orders.length;$('statPending').textContent=d.orders.filter(o=>o.status==='Pendente').length;$('statResellers').textContent=d.resellers.length;$('statPlans').textContent=plans.length;
+ const q=$('orderSearch').value.trim().toLowerCase();const orders=d.orders.filter(o=>(o.name+' '+o.email+' '+o.plan).toLowerCase().includes(q));
+ $('ordersBody').innerHTML=orders.map(o=>`<tr><td>${esc(o.name)}<div class="small muted">${esc(o.email)}</div></td><td>${esc(o.plan)}</td><td>${esc(o.contact)}</td><td><span class="status ${o.status==='Atendido'?'active':o.status==='Cancelado'?'paused':'pending'}">${esc(o.status)}</span></td><td><select aria-label="Status da solicitação" data-status="${esc(o.id)}"><option ${o.status==='Pendente'?'selected':''}>Pendente</option><option ${o.status==='Atendido'?'selected':''}>Atendido</option><option ${o.status==='Cancelado'?'selected':''}>Cancelado</option></select></td></tr>`).join('');
+ $('ordersEmpty').style.display=orders.length?'none':'block';
+ $('resellersBody').innerHTML=d.resellers.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.contact)}</td><td>${esc(r.date)}</td></tr>`).join('');
+ $('resellersEmpty').style.display=d.resellers.length?'none':'block';
+ document.querySelectorAll('[data-status]').forEach(sel=>sel.addEventListener('change',()=>{const data=load(),o=data.orders.find(x=>x.id===sel.dataset.status);if(o){o.status=sel.value;save(data);renderAdmin();toast('Status atualizado.')}}));
+}
+$('orderSearch').addEventListener('input',renderAdmin);
+$('exportCsv').addEventListener('click',()=>{
+ const rows=load().orders;if(!rows.length){toast('Não há solicitações para exportar.');return}
+ const csv=[['Nome','Email','Contato','Plano','Status','Data','Observação'],...rows.map(o=>[o.name,o.email,o.contact,o.plan,o.status,o.date,o.notes])].map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');
+ const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='new-hosting-solicitacoes.csv';a.click();URL.revokeObjectURL(url);toast('Arquivo CSV gerado.');
+});
+$('year').textContent=new Date().getFullYear();renderPlans();renderAdmin();
 })();
 </script>
 </body>
- </html>
+                                                                                                              </html>
     
