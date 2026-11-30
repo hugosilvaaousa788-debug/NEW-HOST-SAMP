@@ -1,162 +1,68 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071426">
-<title>NEW Hosting | Painel</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426"><title>NEW Hosting | Painel</title>
 <style>
 :root{--bg:#071426;--panel:#0d2038;--panel2:#122b49;--line:#214363;--blue:#168cff;--cyan:#42d4ff;--txt:#edf6ff;--muted:#9db3ca;--green:#28c78a;--yellow:#f3bd4f;--red:#ff6577}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#12365b 0,#071426 38%,#050d19 100%);color:var(--txt);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px 0 20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:.4px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#041326;font-weight:1000;box-shadow:0 8px 30px #168cff55}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:2px}.topright{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:12px}.hero{padding:32px;border:1px solid #2a5c83;border-radius:22px;background:linear-gradient(120deg,#10375cdd,#0b1d34ee);box-shadow:0 18px 50px #0005}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.05;margin:10px 0}.hero p{color:#bdd0e3;max-width:650px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:1px solid var(--line);background:#142d49;color:var(--txt);padding:10px 15px;border-radius:11px;font-weight:750}.btn.primary{background:linear-gradient(135deg,var(--blue),#0870d2);border-color:#4cb4ff;color:white}.btn.good{background:#123c35;border-color:#237d69}.btn.danger{background:#421f2b;border-color:#884052}.btn:disabled{opacity:.5;cursor:not-allowed}.tabs{display:flex;gap:8px;overflow:auto;padding:18px 0}.tab{white-space:nowrap;border:1px solid var(--line);background:#0c1d31;color:var(--muted);padding:10px 14px;border-radius:10px}.tab.active{background:#123b62;border-color:var(--blue);color:white}.section{display:none}.section.active{display:block}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:10px 0 16px}.sectionhead h2{margin:0;font-size:24px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(160deg,#102640,#0b1b30);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.card h3{margin:0 0 7px}.price{font-size:26px;font-weight:900;margin:14px 0}.price small{font-size:12px;color:var(--muted);font-weight:600}.tag{display:inline-block;border:1px solid #27547a;color:#91d9ff;border-radius:999px;padding:3px 9px;font-size:11px}.features{padding-left:18px;color:#bfd0e1;min-height:78px}.features li{margin:5px 0}.notice{padding:13px 15px;border:1px solid #6d5728;background:#302817;color:#f8d98b;border-radius:12px;margin:15px 0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}.stat{background:#0c2037;border:1px solid var(--line);border-radius:14px;padding:15px}.stat strong{display:block;font-size:26px}.stat span{color:var(--muted);font-size:12px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;min-width:620px;background:#0b1b30}th,td{text-align:left;padding:12px;border-bottom:1px solid #1b3855}th{color:#9fc4e5;font-size:12px;text-transform:uppercase;letter-spacing:.6px}td{color:#e1edf8}.status{font-size:11px;border-radius:999px;padding:4px 8px;background:#27354a;color:#c8d7e7}.status.pending{background:#45371d;color:#f8d98b}.status.active{background:#123d32;color:#8ff0c7}.status.paused{background:#45232b;color:#ffb4bf}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;color:#b7cce0;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#07182b;color:white;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan)}.formrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.empty{text-align:center;color:var(--muted);padding:24px}.small{font-size:12px}.footer{padding:28px 0 12px;color:#7891aa;text-align:center;font-size:12px}.hidden{display:none!important}.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.search{max-width:280px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#eaf6ff;color:#06182b;padding:11px 16px;border-radius:10px;box-shadow:0 10px 35px #0008;z-index:20;font-weight:700;display:none;max-width:90vw}.modalback{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal{width:min(480px,100%);background:#0d2038;border:1px solid var(--line);border-radius:17px;padding:20px;max-height:90vh;overflow:auto}.modalback.show{display:flex}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#12365b 0,#071426 38%,#050d19 100%);color:var(--txt);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px 0 20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#041326;font-weight:1000}.brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:2px}.topright,.actions,.inline{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:12px}.hero{padding:32px;border:1px solid #2a5c83;border-radius:22px;background:linear-gradient(120deg,#10375cdd,#0b1d34ee)}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.05;margin:10px 0}.hero p,.muted{color:var(--muted)}.btn{border:1px solid var(--line);background:#142d49;color:var(--txt);padding:10px 15px;border-radius:11px;font-weight:750}.btn.primary{background:linear-gradient(135deg,var(--blue),#0870d2);color:white}.btn.danger{background:#421f2b;border-color:#884052}.tabs{display:flex;gap:8px;overflow:auto;padding:18px 0}.tab{white-space:nowrap;border:1px solid var(--line);background:#0c1d31;color:var(--muted);padding:10px 14px;border-radius:10px}.tab.active{background:#123b62;border-color:var(--blue);color:white}.section{display:none}.section.active{display:block}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:10px 0 16px}.sectionhead h2{margin:0;font-size:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(160deg,#102640,#0b1b30);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.card h3{margin:0 0 7px}.price{font-size:26px;font-weight:900;margin:14px 0}.price small,.small{font-size:12px;color:var(--muted)}.tag{display:inline-block;border:1px solid #27547a;color:#91d9ff;border-radius:999px;padding:3px 9px;font-size:11px}.features{padding-left:18px;color:#bfd0e1;min-height:78px}.notice{padding:13px 15px;border:1px solid #6d5728;background:#302817;color:#f8d98b;border-radius:12px;margin:15px 0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}.stat{background:#0c2037;border:1px solid var(--line);border-radius:14px;padding:15px}.stat strong{display:block;font-size:26px}.stat span{color:var(--muted);font-size:12px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;min-width:600px;background:#0b1b30}th,td{text-align:left;padding:12px;border-bottom:1px solid #1b3855}th{color:#9fc4e5;font-size:12px;text-transform:uppercase}td{color:#e1edf8}.status{font-size:11px;border-radius:999px;padding:4px 8px;background:#27354a;color:#c8d7e7}.status.pending{background:#45371d;color:#f8d98b}.status.active{background:#123d32;color:#8ff0c7}.status.paused{background:#45232b;color:#ffb4bf}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;color:#b7cce0;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#07182b;color:white;outline:none}.formrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.empty{text-align:center;color:var(--muted);padding:24px}.footer{padding:28px 0 12px;color:#7891aa;text-align:center;font-size:12px}.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#eaf6ff;color:#06182b;padding:11px 16px;border-radius:10px;z-index:20;font-weight:700;display:none;max-width:90vw}.modalback{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal{width:min(480px,100%);background:#0d2038;border:1px solid var(--line);border-radius:17px;padding:20px;max-height:90vh;overflow:auto}.modalback.show{display:flex}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}
 @media(max-width:600px){.wrap{padding:12px}.hero{padding:22px}.formrow{grid-template-columns:1fr}.top{align-items:flex-start}.brand{font-size:19px}}
 </style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
-<body>
-<div class="wrap">
-<header class="top">
- <div class="brand"><div class="logo">NH</div><div>NEW HOSTING<small>HOSPEDAGEM • TECNOLOGIA • SUPORTE</small></div></div>
- <div class="topright"><span class="pill">Demonstração</span><button class="btn" id="adminShortcut">Painel administrativo</button></div>
-</header>
-
-<section class="hero">
- <div class="eyebrow">SUA ESTRUTURA COMEÇA AQUI</div>
- <h1>Hospedagem com<br><span style="color:var(--cyan)">a sua identidade.</span></h1>
- <p>Conheça os planos demonstrativos da NEW Hosting para SA-MP, MTA, VPS e sites. Consulte os planos e envie uma solicitação de interesse.</p>
- <div class="actions"><button class="btn primary" data-go="loja">Ver planos</button><button class="btn" data-go="cliente">Área do cliente</button></div>
-</section>
-
-<nav class="tabs" aria-label="Navegação principal">
- <button class="tab active" data-tab="loja">Loja</button>
- <button class="tab" data-tab="cliente">Área do cliente</button>
- <button class="tab" data-tab="revendedores">Revendedores</button>
- <button class="tab" data-tab="admin">Administração</button>
-</nav>
-
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">NH</div><div>NEW HOSTING<small>HOSPEDAGEM • TECNOLOGIA • SUPORTE</small></div></div><div class="topright"><span class="pill" id="connectionState">Conectando...</span><button class="btn" id="adminShortcut">Painel administrativo</button></div></header>
+<section class="hero"><div class="eyebrow">SUA ESTRUTURA COMEÇA AQUI</div><h1>Hospedagem com<br><span style="color:var(--cyan)">a sua identidade.</span></h1><p>Conheça os planos demonstrativos da NEW Hosting para SA-MP, MTA, VPS e sites. Consulte os planos e envie uma solicitação de interesse.</p><div class="actions"><button class="btn primary" data-go="loja">Ver planos</button><button class="btn" data-go="cliente">Área do cliente</button></div></section>
+<nav class="tabs"><button class="tab active" data-tab="loja">Loja</button><button class="tab" data-tab="cliente">Área do cliente</button><button class="tab" data-tab="revendedores">Revendedores</button><button class="tab" data-tab="admin">Administração</button></nav>
 <main>
-<section class="section active" id="loja">
- <div class="sectionhead"><div><h2>Nossos planos</h2><div class="muted">Catálogo demonstrativo — disponibilidade sob consulta.</div></div></div>
- <div class="notice">Aviso: os planos abaixo são apenas exemplos. Nenhum servidor é criado e nenhum pagamento é processado por este site.</div>
- <div class="grid" id="plans"></div>
-</section>
-
-<section class="section" id="cliente">
- <div class="sectionhead"><div><h2>Área do cliente</h2><div class="muted">Consulte as solicitações registradas neste navegador.</div></div></div>
- <div class="card">
-  <h3>Consultar solicitações</h3>
-  <div class="formrow">
-   <div class="field"><label for="clientEmail">Seu e-mail</label><input id="clientEmail" type="email" placeholder="voce@email.com"></div>
-   <div class="field" style="align-self:end"><button class="btn primary" id="findOrders">Consultar</button></div>
-  </div>
-  <div id="clientResults" class="muted small">Digite o e-mail usado na solicitação.</div>
- </div>
-</section>
-
-<section class="section" id="revendedores">
- <div class="sectionhead"><div><h2>Área de revendedores</h2><div class="muted">Cadastro de interesse para futuras parcerias.</div></div></div>
- <div class="grid">
-  <div class="card"><span class="tag">PARCERIAS</span><h3>Seja revendedor</h3><p class="muted">Registre seu interesse. A equipe poderá avaliar uma parceria quando a operação estiver disponível.</p>
-   <div class="field"><label for="resellerName">Nome</label><input id="resellerName" placeholder="Seu nome"></div>
-   <div class="field"><label for="resellerContact">Discord ou e-mail</label><input id="resellerContact" placeholder="Seu contato"></div>
-   <button class="btn primary" id="resellerSend">Enviar interesse</button>
-  </div>
-  <div class="card"><h3>Como funciona?</h3><ul class="features"><li>Cadastro de interesse</li><li>Avaliação da parceria</li><li>Condições comerciais a definir</li></ul><p class="small muted">Não há comissão, revenda ou crédito habilitado nesta demonstração.</p></div>
- </div>
-</section>
-
-<section class="section" id="admin">
- <div class="sectionhead"><div><h2>Painel administrativo</h2><div class="muted">Visão local de demonstração.</div></div><button class="btn" id="exportCsv">Exportar solicitações CSV</button></div>
- <div class="notice">Este painel não possui login seguro nem servidor central. Os dados ficam somente no armazenamento deste navegador e não são compartilhados entre aparelhos.</div>
- <div class="stats">
-  <div class="stat"><strong id="statOrders">0</strong><span>Solicitações</span></div>
-  <div class="stat"><strong id="statPending">0</strong><span>Pendentes</span></div>
-  <div class="stat"><strong id="statResellers">0</strong><span>Interesses de revenda</span></div>
-  <div class="stat"><strong id="statPlans">4</strong><span>Planos no catálogo</span></div>
- </div>
- <div class="card" style="margin-bottom:14px"><div class="sectionhead"><div><h3>Solicitações de clientes</h3><span class="muted small">Atualize o status para organizar os contatos.</span></div><input class="field search" id="orderSearch" placeholder="Buscar nome ou e-mail" style="margin:0"></div>
-  <div class="tablewrap"><table><thead><tr><th>Cliente</th><th>Plano</th><th>Contato</th><th>Status</th><th>Ação</th></tr></thead><tbody id="ordersBody"></tbody></table></div>
-  <div id="ordersEmpty" class="empty">Nenhuma solicitação registrada.</div>
- </div>
- <div class="card"><h3>Interesses de revendedores</h3><div class="tablewrap"><table><thead><tr><th>Nome</th><th>Contato</th><th>Data</th></tr></thead><tbody id="resellersBody"></tbody></table></div><div id="resellersEmpty" class="empty">Nenhum cadastro de interesse.</div></div>
-</section>
-</main>
-<footer class="footer">© <span id="year"></span> NEW Hosting • Demonstração independente, sem serviços ativos.</footer>
-</div>
-
-<div class="modalback" id="requestModal">
- <div class="modal">
-  <div class="modalhead"><h3>Solicitar informações</h3><button class="btn" id="closeModal" aria-label="Fechar">✕</button></div>
-  <p class="muted small" id="selectedPlan"></p>
-  <div class="field"><label for="reqName">Nome</label><input id="reqName" maxlength="80" placeholder="Seu nome"></div>
-  <div class="field"><label for="reqEmail">E-mail</label><input id="reqEmail" type="email" maxlength="120" placeholder="voce@email.com"></div>
-  <div class="field"><label for="reqContact">Discord ou WhatsApp</label><input id="reqContact" maxlength="100" placeholder="Seu contato"></div>
-  <div class="field"><label for="reqNotes">Observação (opcional)</label><textarea id="reqNotes" rows="3" maxlength="500" placeholder="Conte o que você precisa"></textarea></div>
-  <div class="notice small">Esta ação apenas registra um pedido de contato neste aparelho. Não é compra, reserva de servidor nem pagamento.</div>
-  <button class="btn primary" id="submitRequest">Enviar solicitação</button>
- </div>
-</div>
-<div class="toast" id="toast" role="status"></div>
-
+<section class="section active" id="loja"><div class="sectionhead"><div><h2>Nossos planos</h2><div class="muted">Catálogo demonstrativo — disponibilidade sob consulta.</div></div></div><div class="notice">Os planos são demonstrativos. Este painel registra solicitações, mas ainda não cria servidores nem processa pagamentos.</div><div class="grid" id="plans"></div></section>
+<section class="section" id="cliente"><div class="sectionhead"><div><h2>Área do cliente</h2><div class="muted">Entre ou crie uma conta para consultar seus pedidos.</div></div></div>
+<div class="grid"><div class="card"><h3>Entrar / criar conta</h3><div class="field"><label>E-mail</label><input id="authEmail" type="email" placeholder="voce@email.com"></div><div class="field"><label>Senha (mínimo 6 caracteres)</label><input id="authPassword" type="password" minlength="6" placeholder="Sua senha"></div><div class="inline"><button class="btn primary" id="signIn">Entrar</button><button class="btn" id="signUp">Criar conta</button></div><p class="small muted" id="authInfo">Você precisa entrar para enviar e consultar solicitações.</p><button class="btn danger hidden" id="signOut">Sair da conta</button></div>
+<div class="card"><h3>Minhas solicitações</h3><div id="clientResults" class="muted small">Entre na sua conta para consultar.</div><button class="btn" id="refreshMine">Atualizar lista</button></div></div></section>
+<section class="section" id="revendedores"><div class="sectionhead"><div><h2>Área de revendedores</h2><div class="muted">Cadastro de interesse para futuras parcerias.</div></div></div><div class="grid"><div class="card"><h3>Seja revendedor</h3><p class="muted">Registre seu interesse. A equipe poderá avaliar uma parceria quando a operação estiver disponível.</p><div class="field"><label>Nome</label><input id="resellerName" maxlength="80" placeholder="Seu nome"></div><div class="field"><label>Discord ou e-mail</label><input id="resellerContact" maxlength="120" placeholder="Seu contato"></div><button class="btn primary" id="resellerSend">Enviar interesse</button></div><div class="card"><h3>Como funciona?</h3><ul class="features"><li>Cadastro de interesse</li><li>Avaliação da parceria</li><li>Condições comerciais a definir</li></ul><p class="small muted">Não há comissão ou revenda habilitada nesta demonstração.</p></div></div></section>
+<section class="section" id="admin"><div class="sectionhead"><div><h2>Painel administrativo</h2><div class="muted">Acesso restrito à conta marcada como admin no Supabase.</div></div><button class="btn" id="reloadAdmin">Atualizar dados</button></div><div id="adminGate" class="notice">Entre com a conta administrativa na Área do cliente.</div><div id="adminContent" class="hidden"><div class="stats"><div class="stat"><strong id="statOrders">0</strong><span>Solicitações</span></div><div class="stat"><strong id="statPending">0</strong><span>Pendentes</span></div><div class="stat"><strong id="statResellers">0</strong><span>Interesses de revenda</span></div><div class="stat"><strong>4</strong><span>Planos demonstrativos</span></div></div><div class="card"><h3>Solicitações de clientes</h3><div class="tablewrap"><table><thead><tr><th>Cliente</th><th>Plano</th><th>Contato</th><th>Status</th><th>Ação</th></tr></thead><tbody id="ordersBody"></tbody></table></div><div id="ordersEmpty" class="empty">Nenhuma solicitação.</div></div><div class="card" style="margin-top:14px"><h3>Interesses de revendedores</h3><div class="tablewrap"><table><thead><tr><th>Nome</th><th>Contato</th><th>Data</th></tr></thead><tbody id="resellersBody"></tbody></table></div><div id="resellersEmpty" class="empty">Nenhum cadastro.</div></div></div></section>
+</main><footer class="footer">© <span id="year"></span> NEW Hosting • Solicitações online via Supabase.</footer></div>
+<div class="modalback" id="requestModal"><div class="modal"><div class="modalhead"><h3>Solicitar informações</h3><button class="btn" id="closeModal">✕</button></div><p class="muted small" id="selectedPlan"></p><div class="field"><label>Nome</label><input id="reqName" maxlength="80" placeholder="Seu nome"></div><div class="field"><label>Discord ou WhatsApp</label><input id="reqContact" maxlength="100" placeholder="Seu contato"></div><div class="field"><label>Observação (opcional)</label><textarea id="reqNotes" rows="3" maxlength="500" placeholder="Conte o que você precisa"></textarea></div><div class="notice small">A solicitação não é compra, reserva de servidor nem pagamento.</div><button class="btn primary" id="submitRequest">Enviar solicitação</button></div></div><div class="toast" id="toast"></div>
 <script>
-(function(){
+(() => {
 'use strict';
+const SUPABASE_URL='https://vgvewdamifuetgwffzia.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_fNIDxW6iugciEQchToV97w_5mILeyGq';
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
 const $=id=>document.getElementById(id);
-const KEY='newhosting_demo_v2';
+let currentUser=null,isAdmin=false,selectedPlan=null;
 const plans=[
- {id:'samp',name:'SA-MP',price:'R$ 3,90',desc:'Plano demonstrativo para comunidades SA-MP.',features:['Consulta de configuração','Suporte a combinar','Ativação não disponível']},
- {id:'mta',name:'MTA',price:'R$ 9,90',desc:'Plano demonstrativo para projetos MTA.',features:['Consulta de recursos','Configuração a combinar','Ativação não disponível']},
- {id:'vps',name:'VPS',price:'Sob consulta',desc:'Consulte futuramente opções de VPS.',features:['Recursos a definir','Localização a definir','Ativação não disponível']},
- {id:'site',name:'Hospedagem de sites',price:'Sob consulta',desc:'Espaço demonstrativo para projetos web.',features:['Domínio a definir','Banco de dados a definir','Ativação não disponível']}
+{id:'samp',name:'SA-MP',price:'R$ 3,90',desc:'Plano demonstrativo para comunidades SA-MP.',features:['Consulta de configuração','Suporte a combinar','Ativação não disponível']},
+{id:'mta',name:'MTA',price:'R$ 9,90',desc:'Plano demonstrativo para projetos MTA.',features:['Consulta de recursos','Configuração a combinar','Ativação não disponível']},
+{id:'vps',name:'VPS',price:'Sob consulta',desc:'Consulte futuramente opções de VPS.',features:['Recursos a definir','Localização a definir','Ativação não disponível']},
+{id:'site',name:'Hospedagem de sites',price:'Sob consulta',desc:'Espaço demonstrativo para projetos web.',features:['Domínio a definir','Banco de dados a definir','Ativação não disponível']}
 ];
-let selected=null;
-function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'{}');return{orders:Array.isArray(v.orders)?v.orders:[],resellers:Array.isArray(v.resellers)?v.resellers:[]}}catch(e){return{orders:[],resellers:[]}}}
-function save(data){localStorage.setItem(KEY,JSON.stringify(data))}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2800)}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',2600)}
-function showTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='admin')renderAdmin()}
+function showTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='admin')loadAdmin()}
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
-$('adminShortcut').addEventListener('click',()=>showTab('admin'));
-function renderPlans(){
- $('plans').innerHTML=plans.map(p=>`<article class="card"><span class="tag">CONSULTA</span><h3>${esc(p.name)}</h3><p class="muted small">${esc(p.desc)}</p><div class="price">${esc(p.price)} <small>${p.price.startsWith('R$')?'/ mês*':''}</small></div><ul class="features">${p.features.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="btn primary" data-plan="${p.id}">Tenho interesse</button></article>`).join('');
- document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>openRequest(b.dataset.plan)));
-}
-function openRequest(id){selected=plans.find(p=>p.id===id);if(!selected)return;$('selectedPlan').textContent='Plano selecionado: '+selected.name;$('requestModal').classList.add('show')}
+$('adminShortcut').onclick=()=>showTab('admin');
+function renderPlans(){$('plans').innerHTML=plans.map(p=>`<article class="card"><span class="tag">CONSULTA</span><h3>${esc(p.name)}</h3><p class="muted small">${esc(p.desc)}</p><div class="price">${esc(p.price)} <small>${p.price.startsWith('R$')?'/ mês*':''}</small></div><ul class="features">${p.features.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="btn primary" data-plan="${p.id}">Tenho interesse</button></article>`).join('');document.querySelectorAll('[data-plan]').forEach(b=>b.onclick=()=>openRequest(b.dataset.plan))}
+function openRequest(id){if(!currentUser){toast('Entre ou crie uma conta primeiro.');showTab('cliente');return}selectedPlan=plans.find(p=>p.id===id);$('selectedPlan').textContent='Plano selecionado: '+selectedPlan.name;$('requestModal').classList.add('show')}
 function closeRequest(){$('requestModal').classList.remove('show')}
-$('closeModal').addEventListener('click',closeRequest);
-$('requestModal').addEventListener('click',e=>{if(e.target===$('requestModal'))closeRequest()});
-$('submitRequest').addEventListener('click',()=>{
- const name=$('reqName').value.trim(),email=$('reqEmail').value.trim(),contact=$('reqContact').value.trim();
- if(!selected||!name||!email||!email.includes('@')||!contact){toast('Preencha nome, e-mail válido e contato.');return}
- const data=load();data.orders.unshift({id:Date.now().toString(36),name,email,contact,notes:$('reqNotes').value.trim(),plan:selected.name,status:'Pendente',date:new Date().toLocaleString('pt-BR')});save(data);
- ['reqName','reqEmail','reqContact','reqNotes'].forEach(id=>$(id).value='');closeRequest();toast('Solicitação registrada neste aparelho.');renderAdmin();
-});
-$('findOrders').addEventListener('click',()=>{
- const email=$('clientEmail').value.trim().toLowerCase();if(!email){toast('Digite seu e-mail.');return}
- const rows=load().orders.filter(o=>o.email.toLowerCase()===email);
- $('clientResults').innerHTML=rows.length?`<div class="tablewrap"><table><thead><tr><th>Plano</th><th>Data</th><th>Status</th></tr></thead><tbody>${rows.map(o=>`<tr><td>${esc(o.plan)}</td><td>${esc(o.date)}</td><td>${esc(o.status)}</td></tr>`).join('')}</tbody></table></div>`:'Nenhuma solicitação encontrada neste navegador.';
-});
-$('resellerSend').addEventListener('click',()=>{
- const name=$('resellerName').value.trim(),contact=$('resellerContact').value.trim();if(!name||!contact){toast('Preencha nome e contato.');return}
- const d=load();d.resellers.unshift({name,contact,date:new Date().toLocaleString('pt-BR')});save(d);$('resellerName').value='';$('resellerContact').value='';toast('Interesse registrado neste aparelho.');renderAdmin();
-});
-function renderAdmin(){
- const d=load();$('statOrders').textContent=d.orders.length;$('statPending').textContent=d.orders.filter(o=>o.status==='Pendente').length;$('statResellers').textContent=d.resellers.length;$('statPlans').textContent=plans.length;
- const q=$('orderSearch').value.trim().toLowerCase();const orders=d.orders.filter(o=>(o.name+' '+o.email+' '+o.plan).toLowerCase().includes(q));
- $('ordersBody').innerHTML=orders.map(o=>`<tr><td>${esc(o.name)}<div class="small muted">${esc(o.email)}</div></td><td>${esc(o.plan)}</td><td>${esc(o.contact)}</td><td><span class="status ${o.status==='Atendido'?'active':o.status==='Cancelado'?'paused':'pending'}">${esc(o.status)}</span></td><td><select aria-label="Status da solicitação" data-status="${esc(o.id)}"><option ${o.status==='Pendente'?'selected':''}>Pendente</option><option ${o.status==='Atendido'?'selected':''}>Atendido</option><option ${o.status==='Cancelado'?'selected':''}>Cancelado</option></select></td></tr>`).join('');
- $('ordersEmpty').style.display=orders.length?'none':'block';
- $('resellersBody').innerHTML=d.resellers.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.contact)}</td><td>${esc(r.date)}</td></tr>`).join('');
- $('resellersEmpty').style.display=d.resellers.length?'none':'block';
- document.querySelectorAll('[data-status]').forEach(sel=>sel.addEventListener('change',()=>{const data=load(),o=data.orders.find(x=>x.id===sel.dataset.status);if(o){o.status=sel.value;save(data);renderAdmin();toast('Status atualizado.')}}));
-}
-$('orderSearch').addEventListener('input',renderAdmin);
-$('exportCsv').addEventListener('click',()=>{
- const rows=load().orders;if(!rows.length){toast('Não há solicitações para exportar.');return}
- const csv=[['Nome','Email','Contato','Plano','Status','Data','Observação'],...rows.map(o=>[o.name,o.email,o.contact,o.plan,o.status,o.date,o.notes])].map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');
- const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='new-hosting-solicitacoes.csv';a.click();URL.revokeObjectURL(url);toast('Arquivo CSV gerado.');
-});
-$('year').textContent=new Date().getFullYear();renderPlans();renderAdmin();
+$('closeModal').onclick=closeRequest;$('requestModal').onclick=e=>{if(e.target===$('requestModal'))closeRequest()};
+$('submitRequest').onclick=async()=>{if(!currentUser||!selectedPlan)return;const name=$('reqName').value.trim(),contact=$('reqContact').value.trim();if(!name||!contact){toast('Preencha nome e contato.');return}
+const {error}=await db.from('hosting_requests').insert({user_id:currentUser.id,name,email:currentUser.email,contact,notes:$('reqNotes').value.trim(),plan:selectedPlan.name,status:'Pendente'});
+if(error){console.error(error);toast('Erro ao salvar. Confira se executou o SQL de configuração.');return}
+['reqName','reqContact','reqNotes'].forEach(id=>$(id).value='');closeRequest();toast('Solicitação salva na nuvem!');loadMine();};
+async function updateAuth(){const {data}=await db.auth.getSession();currentUser=data.session?.user||null;isAdmin=false;if(currentUser){const {data:p,error}=await db.from('profiles').select('role').eq('id',currentUser.id).maybeSingle();if(!error)isAdmin=p?.role==='admin'}
+$('connectionState').textContent='Supabase conectado';$('authInfo').textContent=currentUser?`Conectado: ${currentUser.email}${isAdmin?' • Administrador':''}`:'Você precisa entrar para enviar e consultar solicitações.';$('signOut').classList.toggle('hidden',!currentUser);$('signIn').classList.toggle('hidden',!!currentUser);$('signUp').classList.toggle('hidden',!!currentUser);$('adminGate').classList.toggle('hidden',isAdmin);$('adminContent').classList.toggle('hidden',!isAdmin);if(currentUser)loadMine();if(isAdmin)loadAdmin()}
+$('signUp').onclick=async()=>{const email=$('authEmail').value.trim(),password=$('authPassword').value;if(!email||password.length<6){toast('Informe e-mail e senha com pelo menos 6 caracteres.');return}const {error}=await db.auth.signUp({email,password});if(error){toast(error.message);return}toast('Conta criada. Confira seu e-mail se a confirmação estiver ativada.');};
+$('signIn').onclick=async()=>{const email=$('authEmail').value.trim(),password=$('authPassword').value;if(!email||!password){toast('Informe e-mail e senha.');return}const {error}=await db.auth.signInWithPassword({email,password});if(error){toast(error.message);return}await updateAuth();toast('Login realizado!')};
+$('signOut').onclick=async()=>{await db.auth.signOut();await updateAuth();toast('Você saiu da conta.')};
+async function loadMine(){if(!currentUser)return;const {data,error}=await db.from('hosting_requests').select('id,plan,status,created_at').eq('user_id',currentUser.id).order('created_at',{ascending:false});if(error){$('clientResults').textContent='Não foi possível carregar. Confira as políticas SQL.';return}if(!data.length){$('clientResults').textContent='Você ainda não tem solicitações.';return}$('clientResults').innerHTML='<div class="tablewrap"><table><thead><tr><th>Plano</th><th>Data</th><th>Status</th></tr></thead><tbody>'+data.map(o=>`<tr><td>${esc(o.plan)}</td><td>${new Date(o.created_at).toLocaleString('pt-BR')}</td><td>${esc(o.status)}</td></tr>`).join('')+'</tbody></table></div>'}
+$('refreshMine').onclick=loadMine;
+$('resellerSend').onclick=async()=>{const name=$('resellerName').value.trim(),contact=$('resellerContact').value.trim();if(!name||!contact){toast('Preencha nome e contato.');return}const {error}=await db.from('hosting_reseller_interests').insert({name,contact});if(error){console.error(error);toast('Erro ao salvar. Confira o SQL.');return}$('resellerName').value='';$('resellerContact').value='';toast('Interesse registrado na nuvem!')};
+async function loadAdmin(){if(!isAdmin){$('adminGate').classList.remove('hidden');$('adminContent').classList.add('hidden');return}const [a,b]=await Promise.all([db.from('hosting_requests').select('*').order('created_at',{ascending:false}),db.from('hosting_reseller_interests').select('*').order('created_at',{ascending:false})]);if(a.error||b.error){toast('Erro ao consultar dados. Confira as políticas SQL.');return}const orders=a.data||[],resellers=b.data||[];$('statOrders').textContent=orders.length;$('statPending').textContent=orders.filter(o=>o.status==='Pendente').length;$('statResellers').textContent=resellers.length;$('ordersBody').innerHTML=orders.map(o=>`<tr><td>${esc(o.name)}<div class="small muted">${esc(o.email)}</div></td><td>${esc(o.plan)}</td><td>${esc(o.contact)}</td><td>${esc(o.status)}</td><td><select data-status="${esc(o.id)}"><option ${o.status==='Pendente'?'selected':''}>Pendente</option><option ${o.status==='Atendido'?'selected':''}>Atendido</option><option ${o.status==='Cancelado'?'selected':''}>Cancelado</option></select></td></tr>`).join('');$('ordersEmpty').style.display=orders.length?'none':'block';$('resellersBody').innerHTML=resellers.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.contact)}</td><td>${new Date(r.created_at).toLocaleString('pt-BR')}</td></tr>`).join('');$('resellersEmpty').style.display=resellers.length?'none':'block';document.querySelectorAll('[data-status]').forEach(s=>s.onchange=async()=>{const {error}=await db.from('hosting_requests').update({status:s.value}).eq('id',s.dataset.status);if(error){toast('Não foi possível atualizar.');return}toast('Status atualizado.');loadAdmin()})}
+$('reloadAdmin').onclick=loadAdmin;
+db.auth.onAuthStateChange(()=>setTimeout(updateAuth,0));
+$('year').textContent=new Date().getFullYear();renderPlans();
+updateAuth().catch(e=>{console.error(e);$('connectionState').textContent='Falha na conexão';toast('Não foi possível conectar ao Supabase.')});
 })();
-</script>
-</body>
-                                                                                                              </html>
-    
+</script></body></html>
