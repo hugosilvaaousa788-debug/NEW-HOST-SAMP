@@ -57,4 +57,36 @@ function saveInterest(){let name=document.getElementById('iname').value.trim(),c
 function interest(s){document.getElementById('iservice').value=s;document.querySelector('#loja .card:last-child').scrollIntoView({behavior:'smooth'})}
 function exportCSV(){let a=get();if(!a.length){alert('Ainda não há registros.');return}let rows=[['Nome','Contato','Serviço','Data'],...a.map(x=>[x.name,x.contact,x.service,x.date])];let csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\n');let blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}),u=URL.createObjectURL(blob),link=document.createElement('a');link.href=u;link.download='new-hosting-interesses.csv';link.click();URL.revokeObjectURL(u)}
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active');render()}));render();
+<!-- PAINEL ADMINISTRATIVO NEW HOSTING -->
+<section id="admin" style="display:none;background:#071426;color:white;padding:25px;border-radius:12px;margin:20px">
+  <h1>NEW HOSTING</h1>
+  <h2>Painel Administrativo</h2>
+
+  <div id="loginAdmin">
+    <input id="usuarioAdmin" placeholder="Usuário">
+    <input id="senhaAdmin" type="password" placeholder="Senha">
+    <button onclick="loginNewHost()">Entrar</button>
+    <p id="mensagemAdmin"></p>
+  </div>
+
+  <div id="areaAdmin" style="display:none">
+    <h3>Bem-vindo ao painel!</h3>
+    <button onclick="alert('Clientes em preparação')">Clientes</button>
+    <button onclick="alert('Pedidos em preparação')">Pedidos</button>
+    <button onclick="alert('Planos em preparação')">Planos</button>
+    <button onclick="alert('Revendedores em preparação')">Revendedores</button>
+    <button onclick="sairAdmin()">Sair</button>
+  </div>
+</section>
+
+<script>
+function loginNewHost() {
+  document.getElementById("mensagemAdmin").textContent =
+    "Login seguro ainda não configurado. Este painel é uma demonstração.";
+}
+
+function sairAdmin() {
+  document.getElementById("areaAdmin").style.display = "none";
+  document.getElementById("loginAdmin").style.display = "block";
+}
 </script></body></html>
